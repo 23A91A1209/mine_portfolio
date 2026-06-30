@@ -1,0 +1,59 @@
+.certifications__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.certifications__grid > * {
+  height: 100%;
+}
+
+.cert-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--transition-fast);
+}
+
+.cert-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-soft);
+  color: var(--color-highlight);
+  margin-bottom: 16px;
+}
+
+.cert-card__name {
+  font-size: 1rem;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.cert-card__org {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  margin-bottom: 18px;
+}
+
+.cert-card__footer {
+  display: flex;
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  .certifications__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .certifications__grid {
+    grid-template-columns: 1fr;
+  }
+}

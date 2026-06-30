@@ -1,0 +1,36 @@
+.about__objective {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  line-height: 1.85;
+  max-width: 820px;
+  margin-bottom: 48px;
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.about__card-title {
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.about__card-desc {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+}
